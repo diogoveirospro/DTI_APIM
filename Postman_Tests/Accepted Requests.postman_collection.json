@@ -1,0 +1,1852 @@
+{
+  "info": {
+    "_postman_id": "06bce6f6-f8ac-44d0-9937-aec8bea4b1ed",
+    "name": "Accepted Requests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53427710"
+  },
+  "item": [
+    {
+      "name": "Oauth2",
+      "item": [
+        {
+          "name": "GET /ubisoft/v1/products/{product_id}",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/products/uRoWKoj?language=en&country=US&currency=USD&website_ids=millenniumshoes.com&website_ids=https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "products",
+                "uRoWKoj"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                },
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "currency",
+                  "value": "USD"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "millenniumshoes.com"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2&c3_vendor=oij0m6"
+                }
+              ]
+            },
+            "description": "**Required:**\n\n**product_id:** It is the specific product ID we are looking for.\n\nexample: uRoWKoj  \nCan be obtained via /v1/search for example.\n\n**Optional:**\n\n**website_ids:**\n\nOptional list of website IDs to constrain the buy URL to, relevant if multiple merchants exist. Accepts website IDs or domains (e.g. \"nike.com\").\n\n**language:**\n\nISO 639-1 language code. Matches any language when unset; defaults to 'en' only when country and currency are also unset.\n\nInput should be 'en', 'de', 'fr', 'it', 'es', 'nl', 'sv', 'fi', 'pt', 'cs', 'el' or 'ro'.\n\n**country:**\n\n3166-1 alpha-2 country code. Matches any country when unset; defaults to 'US' only when language and currency are also unset.\n\nInput should be 'US', 'GB', 'EU', 'AU', 'CA', 'IE', 'DE', 'AT', 'FR', 'BE', 'IT', 'ES', 'NL', 'SE', 'FI', 'PT', 'CZ', 'GR' or 'RO'.\n\n**currency:**\n\nISO 4217 currency code. When unset, inferred from `country` (e.g. GB -> GBP); falls back to 'USD' only when all three locale fields are unset.\n\nInput should be 'USD', 'CAD', 'AUD', 'GBP', 'EUR', 'SEK', 'CZK' or 'RON'."
+          },
+          "response": []
+        },
+        {
+          "name": "POST /ubisoft/v0/price-tracking/start",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"canonical_product_id\": \"uRoWKoj\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{ubisoft_api}}/v0/price-tracking/start",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v0",
+                "price-tracking",
+                "start"
+              ]
+            },
+            "description": "**Body:**\n\n**canonical_product_id:** It is the specific product ID we are looking for.\n\nexample: uRoWKoj  \nCan be obtained via /v1/search for example."
+          },
+          "response": []
+        },
+        {
+          "name": "POST /ubisoft/v0/price-tracking/stop",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"canonical_product_id\": \"uRoWKoj\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{ubisoft_api}}/v0/price-tracking/stop",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v0",
+                "price-tracking",
+                "stop"
+              ]
+            },
+            "description": "**Body:**\n\n**canonical_product_id:** It is the specific product ID we are looking for.\n\nexample: uRoWKoj  \nCan be obtained via /v1/search for example."
+          },
+          "response": []
+        },
+        {
+          "name": "POST /ubisoft/v1/lookup",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"url\": \"https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6\",\r\n  \"max_staleness_hours\": 3\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/lookup",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "lookup"
+              ]
+            },
+            "description": "**Required:**\n\n**url:**\n\nThe URL of the product to look up\n\n**Optional:**\n\n**max_staleness_hours:**\n\nMaximum age (in hours) of cached product data before forcing a fresh lookup. Defaults to 3 hours."
+          },
+          "response": []
+        },
+        {
+          "name": "POST /ubisoft/v1/similar",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"product_id\": \"WbSJY8t\",\r\n\"limit\": 10,\r\n\"filters\": {\r\n\"brand_ids\": [\"MpZS\"],\r\n\"gender\": \"female\",\r\n\"condition\": \"new\",\r\n\"age\": [\"adult\"],\r\n\"price\": {\r\n\"min_price\": 40,\r\n\"max_price\": 150\r\n},\r\n\"availability\": [\"InStock\"],\r\n\"website_ids\": [\"nike.com\", \"footlocker.com\"],\r\n\"category_ids\": [\"Apparel & Accessories > Shoes\"],\r\n\"exclude_brand_ids\": [],\r\n\"exclude_website_ids\": [],\r\n\"exclude_category_ids\": []\r\n},\r\n\"config\": {\r\n\"language\": \"en\",\r\n\"country\": \"US\",\r\n\"currency\": \"USD\"\r\n}\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/similar",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "similar"
+              ]
+            },
+            "description": "### **product_id** _(string, required)_\n\nCanonical product ID to find similar products for.\n\n---\n\n### **limit** _(integer, optional)_\n\nOptional limit on the number of results. Default is 20, maximum is 30.\n\n---\n\n### **filters** _(object, optional)_\n\nOptional filters. Search will only consider products that match all of the filters.\n\n#### **filters.brand_ids** _(string\\[\\])_\n\nIf provided, only products from these brands will be returned.\n\n#### **filters.gender** _(enum)_\n\nFilter by gender.\n\nAllowed values:\n\n```\nmale, female\n\n ```\n\n---\n\n#### **filters.condition** _(enum)_\n\nFilter by product condition.\n\nAllowed values:\n\n```\nnew, refurbished, used\n\n ```\n\n---\n\n#### **filters.age** _(enum\\[\\])_\n\nFilter by age group.\n\nAllowed values:\n\n```\nnewborn, infant, toddler, kids, adult\n\n ```\n\n---\n\n#### **filters.price** _(object)_\n\nFilter by price range.\n\n- **min_price** _(number)_ — Minimum price\n    \n- **max_price** _(number)_ — Maximum price\n    \n\n---\n\n#### **filters.availability** _(enum\\[\\])_\n\nFilter by availability.\n\nAllowed values:\n\n```\nInStock, LimitedAvailability, PreOrder, BackOrder, SoldOut, OutOfStock, Discontinued, Unknown\n\n ```\n\n---\n\n#### **filters.website_ids** _(string\\[\\])_\n\nIf provided, only products from these websites will be returned.\n\nAccepts website IDs or domains (e.g. `nike.com`).\n\n---\n\n#### **filters.category_ids** _(string\\[\\])_\n\nIf provided, only products from these categories will be returned.\n\nAccepts category slugs.\n\n---\n\n#### **filters.exclude_brand_ids** _(string\\[\\])_\n\nExclude products from these brands.\n\n---\n\n#### **filters.exclude_website_ids** _(string\\[\\])_\n\nExclude products from these websites.\n\n---\n\n#### **filters.exclude_category_ids** _(string\\[\\])_\n\nExclude products from these categories (and their descendants).\n\n---\n\n### **config** _(object, optional)_\n\nOptional locale configuration.\n\n#### **config.language** _(enum)_\n\nISO 639-1 language code.\n\n```\nen, de, fr, it, es, nl, sv, fi, pt, cs\n\n ```\n\n---\n\n#### **config.country** _(enum)_\n\nISO 3166-1 alpha-2 country code.\n\n```\nUS, GB, EU, AU, CA, IE, DE, AT, FR, BE, IT, ES, NL, SE, FI, PT, CZ\n\n ```\n\n---\n\n#### **config.currency** _(enum)_\n\nISO 4217 currency code.\n\n```\nUSD, CAD, AUD, GBP, EUR, SEK, CZK\n\n ```\n\n---\n\n### **page_token** _(string, optional)_\n\nUsed for pagination from previous response. Can be found at the end of a request.\n\nExemplos de JSON compativéis:\n\n# Exemplo mínimo\n\n{  \n\"product_id\": \"WbSJY8t\"  \n}\n\n---\n\n# Exemplo completo\n\n{  \n\"product_id\": \"WbSJY8t\",  \n\"limit\": 10,  \n\"filters\": {  \n\"brand_ids\": \\[\"MpZS\"\\],  \n\"gender\": \"female\",  \n\"condition\": \"new\",  \n\"age\": \\[\"adult\"\\],  \n\"price\": {  \n\"min_price\": 40,  \n\"max_price\": 150  \n},  \n\"availability\": \\[\"InStock\"\\],  \n\"website_ids\": \\[\"nike.com\", \"footlocker.com\"\\],  \n\"category_ids\": \\[\"Apparel & Accessories > Shoes\"\\],  \n\"exclude_brand_ids\": \\[\\],  \n\"exclude_website_ids\": \\[\\],  \n\"exclude_category_ids\": \\[\\]  \n},  \n\"config\": {  \n\"language\": \"en\",  \n\"country\": \"US\",  \n\"currency\": \"USD\"  \n}  \n}\n\n# Exemplo com paginação\n\n{  \n\"product_id\": \"WbSJY8t\",  \n\"page_token\": \"eyJjYWNoZV9rZXkiOiAic2VhcmNoOmE2MjY1YWJhYjM1NWM3MmQiLCAib2Zmc2V0IjogNX0=\"  \n}"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /ubisoft/v1/search",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"query\": \"nike shoes\",\r\n\"limit\": 10,\r\n\"filters\": {\r\n\"brand_ids\": [\"MpZS\"],\r\n\"gender\": \"female\",\r\n\"condition\": \"new\",\r\n\"age\": [\"adult\"],\r\n\"price\": {\r\n\"min_price\": 40,\r\n\"max_price\": 200\r\n},\r\n\"availability\": [\"InStock\"],\r\n\"website_ids\": [\"nike.com\", \"footlocker.com\"],\r\n\"category_ids\": [\"Apparel & Accessories > Shoes\"],\r\n\"exclude_brand_ids\": [],\r\n\"exclude_website_ids\": [],\r\n\"exclude_category_ids\": []\r\n},\r\n\"config\": {\r\n\"language\": \"en\",\r\n\"country\": \"US\",\r\n\"currency\": \"USD\",\r\n\"keyword_search_only\": false\r\n}\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/search",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "search"
+              ]
+            },
+            "description": "### **query** _(string, optional)_\n\nSearch query.\n\nAt least one of `query`, `image_url`, or `base64_image` must be provided.\n\nExample:\n\n```\n\"nike shoes\"\n\n ```\n\n---\n\n### **image_url** _(string, optional)_\n\nPublic image URL used for visual search.\n\n---\n\n### **base64_image** _(string, optional)_\n\nBase64 encoded image.\n\n---\n\n### **limit** _(integer, optional)_\n\nMaximum number of results.\n\nDefault: 20\n\nMax: 30\n\n---\n\n## **filters** _(object, optional)_\n\nSearch will only return products matching ALL filters.\n\n---\n\n### **filters.brand_ids** _(string\\[\\])_\n\nFilter by brand IDs.\n\n---\n\n### **filters.gender** _(enum)_\n\n```\nmale, female\n\n ```\n\n---\n\n### **filters.condition** _(enum)_\n\n```\nnew, refurbished, used\n\n ```\n\n---\n\n### **filters.age** _(enum\\[\\])_\n\n```\nnewborn, infant, toddler, kids, adult\n\n ```\n\n---\n\n### **filters.price** _(object)_\n\n- **min_price** _(number)_\n    \n- **max_price** _(number)_\n    \n\n---\n\n### **filters.availability** _(enum\\[\\])_\n\n```\nInStock, LimitedAvailability, PreOrder, BackOrder, SoldOut, OutOfStock, Discontinued, Unknown\n\n ```\n\n---\n\n### **filters.website_ids** _(string\\[\\])_\n\nExample:\n\n```\nnike.com\n\n ```\n\n---\n\n### **filters.category_ids** _(string\\[\\])_\n\nExample:\n\n```\nApparel & Accessories > Shoes\n\n ```\n\n---\n\n### **filters.exclude_brand_ids** _(string\\[\\])_\n\nExclude brands\n\n---\n\n### **filters.exclude_website_ids** _(string\\[\\])_\n\nExclude websites\n\n---\n\n### **filters.exclude_category_ids** _(string\\[\\])_\n\nExclude categories\n\n---\n\n## **config** _(object, optional)_\n\n### **config.language**\n\n```\nen, de, fr, it, es, nl, sv, fi, pt, cs\n\n ```\n\n---\n\n### **config.country**\n\n```\nUS, GB, EU, AU, CA, IE, DE, AT, FR, BE, IT, ES, NL, SE, FI, PT, CZ\n\n ```\n\n---\n\n### **config.currency**\n\n```\nUSD, CAD, AUD, GBP, EUR, SEK, CZK\n\n ```\n\n---\n\n### **config.keyword_search_only** _(boolean)_\n\n- `true` → keyword only\n    \n- `false` → hybrid (default)\n    \n\n⚠️ Cannot be used with image search\n\n---\n\n### **page_token** _(string, optional)_\n\nUsed for pagination from previous response. Can be found at the end of a request.\n\nExemplos de JSON compativéis:\n\n# EXEMPLO COMPLETO (USA TODOS OS CAMPOS)\n\n{  \n\"query\": \"nike shoes\",  \n\"limit\": 10,  \n\"filters\": {  \n\"brand_ids\": \\[\"MpZS\"\\],  \n\"gender\": \"female\",  \n\"condition\": \"new\",  \n\"age\": \\[\"adult\"\\],  \n\"price\": {  \n\"min_price\": 40,  \n\"max_price\": 200  \n},  \n\"availability\": \\[\"InStock\"\\],  \n\"website_ids\": \\[\"nike.com\", \"footlocker.com\"\\],  \n\"category_ids\": \\[\"Apparel & Accessories > Shoes\"\\],  \n\"exclude_brand_ids\": \\[\\],  \n\"exclude_website_ids\": \\[\\],  \n\"exclude_category_ids\": \\[\\]  \n},  \n\"config\": {  \n\"language\": \"en\",  \n\"country\": \"US\",  \n\"currency\": \"USD\",  \n\"keyword_search_only\": false  \n}  \n}\n\n---\n\n# EXEMPLO MÍNIMO\n\n{  \n\"query\": \"nike\"  \n}\n\n# EXEMPLO COM IMAGE SEARCH\n\n{  \n\"image_url\": \"[https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&amp;mid=Kddv](https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&mid=Kddv)[\"](https://example.com/shoe.jpg),  \n\"limit\": 10  \n}\n\n# EXEMPLO COM PAGINATION\n\n{  \n\"query\": \"nike shoes\",  \n\"page_token\": \"eyJjYWNoZV9rZXkiOiAic2VhcmNoOjJiODcxZTlmNGQzNzM5YTkiLCAib2Zmc2V0IjogNX0=\"  \n}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /ubisoft/v0/price-tracking/history/{canonical_product_id}",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v0/price-tracking/history/OpWMqI6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v0",
+                "price-tracking",
+                "history",
+                "OpWMqI6"
+              ],
+              "query": [
+                {
+                  "key": "days",
+                  "value": "30",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "### **canonical_product_id** _(string, required)_\n\nCanonical product ID to retrieve price history for.\n\n### **days** _(integer, optional)_\n\nNumber of days of price history to fetch.\n\n- Default: `30`\n    \n- Maximum: `30`"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /ubisoft/v0/price-tracking/subscriptions",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v0/price-tracking/subscriptions?limit=1",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v0",
+                "price-tracking",
+                "subscriptions"
+              ],
+              "query": [
+                {
+                  "key": "cursor",
+                  "value": "eyJzdWJzY3JpcHRpb25faWQiOiAiMDFLUzdLR0YxNlpZSDlQUEZWWDBYWUJDOEMiLCAic3Vic2NyaXB0aW9uX3N0YXR1cyI6ICJhY3RpdmUiLCAidmVuZG9yX2lkIjogIk9pajBNNiJ9",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "limit",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "### **cursor** _(string, optional)_\n\nPagination cursor from a previous response. Its the value next_cursor.\n\n### **limit** _(integer, optional)_\n\nMaximum number of results to return.\n\n- Default: `20`\n    \n- Minimum: `1`\n    \n- Maximum: `100`"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /pricesAPI/products/search",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{prices_api}}/products/search?q=Star wars lego set&country=pt&limit=5",
+              "host": [
+                "{{prices_api}}"
+              ],
+              "path": [
+                "products",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "Star wars lego set"
+                },
+                {
+                  "key": "country",
+                  "value": "pt"
+                },
+                {
+                  "key": "limit",
+                  "value": "5"
+                }
+              ]
+            },
+            "description": "### q (string, required)\n\nTexto do produto ou URL a pesquisar.\n\n- Pode ser:\n    \n    - Nome → `\"iphone 15\"`\n        \n    - URL → `\"https://amazon.com/...\"`\n        \n- Obrigatório\n    \n\n### country (string, optional)\n\nCódigo do país (ISO).\n\n- Default: `au`\n    \n\nPossibeis:\n\nUS - AU - GB - IE - NZ - DE - FR - CA - IT - ES - PT - NL - BE - AT - CH - SE - NO - DK - FI - PL - CZ - SK - HU - RO - GR - UA - TR - IL - AE - SA - ZA - IN - JP - KR - TW - HK - SG - MY - TH - ID - PH - VN - MX - BR - AR - CL - CO\n\n### limit (integer, optional)\n\nNúmero máximo de produtos devolvidos.\n\n- Default: `3`\n    \n- Máximo: `10`"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "OAUTH2 Teste",
+      "item": [
+        {
+          "name": "GET /pricesAPI/products/search",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "RLZygsT1GvItGoF4XkTFs05DjQPXC5Rk0WoP-mk6tNwHJRUSV050xgzuxgZtF836",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa11qyutmeU9KNuq698",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "Test",
+                  "type": "string"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{prices_api}}/products/search?q=macbook pro&country=pt&limit=5",
+              "host": [
+                "{{prices_api}}"
+              ],
+              "path": [
+                "products",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "macbook pro"
+                },
+                {
+                  "key": "country",
+                  "value": "pt"
+                },
+                {
+                  "key": "limit",
+                  "value": "5"
+                }
+              ]
+            },
+            "description": "### q (string, required)\n\nTexto do produto ou URL a pesquisar.\n\n- Pode ser:\n    \n    - Nome → `\"iphone 15\"`\n        \n    - URL → `\"https://amazon.com/...\"`\n        \n- Obrigatório\n    \n\n### country (string, optional)\n\nCódigo do país (ISO).\n\n- Default: `au`\n    \n\nPossibeis:\n\nUS - AU - GB - IE - NZ - DE - FR - CA - IT - ES - PT - NL - BE - AT - CH - SE - NO - DK - FI - PL - CZ - SK - HU - RO - GR - UA - TR - IL - AE - SA - ZA - IN - JP - KR - TW - HK - SG - MY - TH - ID - PH - VN - MX - BR - AR - CL - CO\n\n### limit (integer, optional)\n\nNúmero máximo de produtos devolvidos.\n\n- Default: `3`\n    \n- Máximo: `10`"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /ubisoft/v1/products/{product_id}",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "Test",
+                  "type": "string"
+                },
+                {
+                  "key": "clientSecret",
+                  "value": "RLZygsT1GvItGoF4XkTFs05DjQPXC5Rk0WoP-mk6tNwHJRUSV050xgzuxgZtF836",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa11qyutmeU9KNuq698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/products/uRoWKoj?language=en&country=US&currency=USD&website_ids=millenniumshoes.com&website_ids=https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "products",
+                "uRoWKoj"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                },
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "currency",
+                  "value": "USD"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "millenniumshoes.com"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6"
+                }
+              ]
+            },
+            "description": "**Required:**\n\n**product_id:** It is the specific product ID we are looking for.\n\nexample: uRoWKoj  \nCan be obtained via /v1/search for example.\n\n**Optional:**\n\n**website_ids:**\n\nOptional list of website IDs to constrain the buy URL to, relevant if multiple merchants exist. Accepts website IDs or domains (e.g. \"nike.com\").\n\n**language:**\n\nISO 639-1 language code. Matches any language when unset; defaults to 'en' only when country and currency are also unset.\n\nInput should be 'en', 'de', 'fr', 'it', 'es', 'nl', 'sv', 'fi', 'pt', 'cs', 'el' or 'ro'.\n\n**country:**\n\n3166-1 alpha-2 country code. Matches any country when unset; defaults to 'US' only when language and currency are also unset.\n\nInput should be 'US', 'GB', 'EU', 'AU', 'CA', 'IE', 'DE', 'AT', 'FR', 'BE', 'IT', 'ES', 'NL', 'SE', 'FI', 'PT', 'CZ', 'GR' or 'RO'.\n\n**currency:**\n\nISO 4217 currency code. When unset, inferred from `country` (e.g. GB -> GBP); falls back to 'USD' only when all three locale fields are unset.\n\nInput should be 'USD', 'CAD', 'AUD', 'GBP', 'EUR', 'SEK', 'CZK' or 'RON'."
+          },
+          "response": []
+        },
+        {
+          "name": "POST /ubisoft/v0/price-tracking/start",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "scope",
+                  "value": "Test",
+                  "type": "string"
+                },
+                {
+                  "key": "clientSecret",
+                  "value": "RLZygsT1GvItGoF4XkTFs05DjQPXC5Rk0WoP-mk6tNwHJRUSV050xgzuxgZtF836",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa11qyutmeU9KNuq698",
+                  "type": "string"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"canonical_product_id\": \"uRoWKoj\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{ubisoft_api}}/v0/price-tracking/start",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v0",
+                "price-tracking",
+                "start"
+              ]
+            },
+            "description": "**Body:**\n\n**canonical_product_id:** It is the specific product ID we are looking for.\n\nexample: uRoWKoj  \nCan be obtained via /v1/search for example."
+          },
+          "response": []
+        },
+        {
+          "name": "POST /ubisoft/v0/price-tracking/stop",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "scope",
+                  "value": "Test",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "clientSecret",
+                  "value": "RLZygsT1GvItGoF4XkTFs05DjQPXC5Rk0WoP-mk6tNwHJRUSV050xgzuxgZtF836",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa11qyutmeU9KNuq698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"canonical_product_id\": \"uRoWKoj\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{ubisoft_api}}/v0/price-tracking/stop",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v0",
+                "price-tracking",
+                "stop"
+              ]
+            },
+            "description": "**Body:**\n\n**canonical_product_id:** It is the specific product ID we are looking for.\n\nexample: uRoWKoj  \nCan be obtained via /v1/search for example."
+          },
+          "response": []
+        },
+        {
+          "name": "POST /ubisoft/v1/lookup",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "scope",
+                  "value": "Test",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "clientSecret",
+                  "value": "RLZygsT1GvItGoF4XkTFs05DjQPXC5Rk0WoP-mk6tNwHJRUSV050xgzuxgZtF836",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa11qyutmeU9KNuq698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"url\": \"https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6\",\r\n  \"max_staleness_hours\": 3\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/lookup",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "lookup"
+              ]
+            },
+            "description": "**Required:**\n\n**url:**\n\nThe URL of the product to look up\n\n**Optional:**\n\n**max_staleness_hours:**\n\nMaximum age (in hours) of cached product data before forcing a fresh lookup. Defaults to 3 hours."
+          },
+          "response": []
+        },
+        {
+          "name": "POST /ubisoft/v1/similar",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "scope",
+                  "value": "Test",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa11qyutmeU9KNuq698",
+                  "type": "string"
+                },
+                {
+                  "key": "clientSecret",
+                  "value": "RLZygsT1GvItGoF4XkTFs05DjQPXC5Rk0WoP-mk6tNwHJRUSV050xgzuxgZtF836",
+                  "type": "string"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"product_id\": \"WbSJY8t\",\r\n\"limit\": 10,\r\n\"filters\": {\r\n\"brand_ids\": [\"MpZS\"],\r\n\"gender\": \"female\",\r\n\"condition\": \"new\",\r\n\"age\": [\"adult\"],\r\n\"price\": {\r\n\"min_price\": 40,\r\n\"max_price\": 150\r\n},\r\n\"availability\": [\"InStock\"],\r\n\"website_ids\": [\"nike.com\", \"footlocker.com\"],\r\n\"category_ids\": [\"Apparel & Accessories > Shoes\"],\r\n\"exclude_brand_ids\": [],\r\n\"exclude_website_ids\": [],\r\n\"exclude_category_ids\": []\r\n},\r\n\"config\": {\r\n\"language\": \"en\",\r\n\"country\": \"US\",\r\n\"currency\": \"USD\"\r\n}\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/similar",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "similar"
+              ]
+            },
+            "description": "### **product_id** _(string, required)_\n\nCanonical product ID to find similar products for.\n\n---\n\n### **limit** _(integer, optional)_\n\nOptional limit on the number of results. Default is 20, maximum is 30.\n\n---\n\n### **filters** _(object, optional)_\n\nOptional filters. Search will only consider products that match all of the filters.\n\n#### **filters.brand_ids** _(string\\[\\])_\n\nIf provided, only products from these brands will be returned.\n\n#### **filters.gender** _(enum)_\n\nFilter by gender.\n\nAllowed values:\n\n```\nmale, female\n\n ```\n\n---\n\n#### **filters.condition** _(enum)_\n\nFilter by product condition.\n\nAllowed values:\n\n```\nnew, refurbished, used\n\n ```\n\n---\n\n#### **filters.age** _(enum\\[\\])_\n\nFilter by age group.\n\nAllowed values:\n\n```\nnewborn, infant, toddler, kids, adult\n\n ```\n\n---\n\n#### **filters.price** _(object)_\n\nFilter by price range.\n\n- **min_price** _(number)_ — Minimum price\n    \n- **max_price** _(number)_ — Maximum price\n    \n\n---\n\n#### **filters.availability** _(enum\\[\\])_\n\nFilter by availability.\n\nAllowed values:\n\n```\nInStock, LimitedAvailability, PreOrder, BackOrder, SoldOut, OutOfStock, Discontinued, Unknown\n\n ```\n\n---\n\n#### **filters.website_ids** _(string\\[\\])_\n\nIf provided, only products from these websites will be returned.\n\nAccepts website IDs or domains (e.g. `nike.com`).\n\n---\n\n#### **filters.category_ids** _(string\\[\\])_\n\nIf provided, only products from these categories will be returned.\n\nAccepts category slugs.\n\n---\n\n#### **filters.exclude_brand_ids** _(string\\[\\])_\n\nExclude products from these brands.\n\n---\n\n#### **filters.exclude_website_ids** _(string\\[\\])_\n\nExclude products from these websites.\n\n---\n\n#### **filters.exclude_category_ids** _(string\\[\\])_\n\nExclude products from these categories (and their descendants).\n\n---\n\n### **config** _(object, optional)_\n\nOptional locale configuration.\n\n#### **config.language** _(enum)_\n\nISO 639-1 language code.\n\n```\nen, de, fr, it, es, nl, sv, fi, pt, cs\n\n ```\n\n---\n\n#### **config.country** _(enum)_\n\nISO 3166-1 alpha-2 country code.\n\n```\nUS, GB, EU, AU, CA, IE, DE, AT, FR, BE, IT, ES, NL, SE, FI, PT, CZ\n\n ```\n\n---\n\n#### **config.currency** _(enum)_\n\nISO 4217 currency code.\n\n```\nUSD, CAD, AUD, GBP, EUR, SEK, CZK\n\n ```\n\n---\n\n### **page_token** _(string, optional)_\n\nUsed for pagination from previous response. Can be found at the end of a request.\n\nExemplos de JSON compativéis:\n\n# Exemplo mínimo\n\n{  \n\"product_id\": \"WbSJY8t\"  \n}\n\n---\n\n# Exemplo completo\n\n{  \n\"product_id\": \"WbSJY8t\",  \n\"limit\": 10,  \n\"filters\": {  \n\"brand_ids\": \\[\"MpZS\"\\],  \n\"gender\": \"female\",  \n\"condition\": \"new\",  \n\"age\": \\[\"adult\"\\],  \n\"price\": {  \n\"min_price\": 40,  \n\"max_price\": 150  \n},  \n\"availability\": \\[\"InStock\"\\],  \n\"website_ids\": \\[\"nike.com\", \"footlocker.com\"\\],  \n\"category_ids\": \\[\"Apparel & Accessories > Shoes\"\\],  \n\"exclude_brand_ids\": \\[\\],  \n\"exclude_website_ids\": \\[\\],  \n\"exclude_category_ids\": \\[\\]  \n},  \n\"config\": {  \n\"language\": \"en\",  \n\"country\": \"US\",  \n\"currency\": \"USD\"  \n}  \n}\n\n# Exemplo com paginação\n\n{  \n\"product_id\": \"WbSJY8t\",  \n\"page_token\": \"eyJjYWNoZV9rZXkiOiAic2VhcmNoOmE2MjY1YWJhYjM1NWM3MmQiLCAib2Zmc2V0IjogNX0=\"  \n}"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /ubisoft/v1/search",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "scope",
+                  "value": "Test",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa11qyutmeU9KNuq698",
+                  "type": "string"
+                },
+                {
+                  "key": "clientSecret",
+                  "value": "RLZygsT1GvItGoF4XkTFs05DjQPXC5Rk0WoP-mk6tNwHJRUSV050xgzuxgZtF836",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"query\": \"nike shoes\",\r\n\"limit\": 10,\r\n\"filters\": {\r\n\"brand_ids\": [\"MpZS\"],\r\n\"gender\": \"female\",\r\n\"condition\": \"new\",\r\n\"age\": [\"adult\"],\r\n\"price\": {\r\n\"min_price\": 40,\r\n\"max_price\": 200\r\n},\r\n\"availability\": [\"InStock\"],\r\n\"website_ids\": [\"nike.com\", \"footlocker.com\"],\r\n\"category_ids\": [\"Apparel & Accessories > Shoes\"],\r\n\"exclude_brand_ids\": [],\r\n\"exclude_website_ids\": [],\r\n\"exclude_category_ids\": []\r\n},\r\n\"config\": {\r\n\"language\": \"en\",\r\n\"country\": \"US\",\r\n\"currency\": \"USD\",\r\n\"keyword_search_only\": false\r\n}\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/search",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "search"
+              ]
+            },
+            "description": "### **query** _(string, optional)_\n\nSearch query.\n\nAt least one of `query`, `image_url`, or `base64_image` must be provided.\n\nExample:\n\n```\n\"nike shoes\"\n\n ```\n\n---\n\n### **image_url** _(string, optional)_\n\nPublic image URL used for visual search.\n\n---\n\n### **base64_image** _(string, optional)_\n\nBase64 encoded image.\n\n---\n\n### **limit** _(integer, optional)_\n\nMaximum number of results.\n\nDefault: 20\n\nMax: 30\n\n---\n\n## **filters** _(object, optional)_\n\nSearch will only return products matching ALL filters.\n\n---\n\n### **filters.brand_ids** _(string\\[\\])_\n\nFilter by brand IDs.\n\n---\n\n### **filters.gender** _(enum)_\n\n```\nmale, female\n\n ```\n\n---\n\n### **filters.condition** _(enum)_\n\n```\nnew, refurbished, used\n\n ```\n\n---\n\n### **filters.age** _(enum\\[\\])_\n\n```\nnewborn, infant, toddler, kids, adult\n\n ```\n\n---\n\n### **filters.price** _(object)_\n\n- **min_price** _(number)_\n    \n- **max_price** _(number)_\n    \n\n---\n\n### **filters.availability** _(enum\\[\\])_\n\n```\nInStock, LimitedAvailability, PreOrder, BackOrder, SoldOut, OutOfStock, Discontinued, Unknown\n\n ```\n\n---\n\n### **filters.website_ids** _(string\\[\\])_\n\nExample:\n\n```\nnike.com\n\n ```\n\n---\n\n### **filters.category_ids** _(string\\[\\])_\n\nExample:\n\n```\nApparel & Accessories > Shoes\n\n ```\n\n---\n\n### **filters.exclude_brand_ids** _(string\\[\\])_\n\nExclude brands\n\n---\n\n### **filters.exclude_website_ids** _(string\\[\\])_\n\nExclude websites\n\n---\n\n### **filters.exclude_category_ids** _(string\\[\\])_\n\nExclude categories\n\n---\n\n## **config** _(object, optional)_\n\n### **config.language**\n\n```\nen, de, fr, it, es, nl, sv, fi, pt, cs\n\n ```\n\n---\n\n### **config.country**\n\n```\nUS, GB, EU, AU, CA, IE, DE, AT, FR, BE, IT, ES, NL, SE, FI, PT, CZ\n\n ```\n\n---\n\n### **config.currency**\n\n```\nUSD, CAD, AUD, GBP, EUR, SEK, CZK\n\n ```\n\n---\n\n### **config.keyword_search_only** _(boolean)_\n\n- `true` → keyword only\n    \n- `false` → hybrid (default)\n    \n\n⚠️ Cannot be used with image search\n\n---\n\n### **page_token** _(string, optional)_\n\nUsed for pagination from previous response. Can be found at the end of a request.\n\nExemplos de JSON compativéis:\n\n# EXEMPLO COMPLETO (USA TODOS OS CAMPOS)\n\n{  \n\"query\": \"nike shoes\",  \n\"limit\": 10,  \n\"filters\": {  \n\"brand_ids\": \\[\"MpZS\"\\],  \n\"gender\": \"female\",  \n\"condition\": \"new\",  \n\"age\": \\[\"adult\"\\],  \n\"price\": {  \n\"min_price\": 40,  \n\"max_price\": 200  \n},  \n\"availability\": \\[\"InStock\"\\],  \n\"website_ids\": \\[\"nike.com\", \"footlocker.com\"\\],  \n\"category_ids\": \\[\"Apparel & Accessories > Shoes\"\\],  \n\"exclude_brand_ids\": \\[\\],  \n\"exclude_website_ids\": \\[\\],  \n\"exclude_category_ids\": \\[\\]  \n},  \n\"config\": {  \n\"language\": \"en\",  \n\"country\": \"US\",  \n\"currency\": \"USD\",  \n\"keyword_search_only\": false  \n}  \n}\n\n---\n\n# EXEMPLO MÍNIMO\n\n{  \n\"query\": \"nike\"  \n}\n\n# EXEMPLO COM IMAGE SEARCH\n\n{  \n\"image_url\": \"[https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&amp;mid=Kddv](https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&mid=Kddv)[\"](https://example.com/shoe.jpg),  \n\"limit\": 10  \n}\n\n# EXEMPLO COM PAGINATION\n\n{  \n\"query\": \"nike shoes\",  \n\"page_token\": \"eyJjYWNoZV9rZXkiOiAic2VhcmNoOjJiODcxZTlmNGQzNzM5YTkiLCAib2Zmc2V0IjogNX0=\"  \n}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /ubisoft/v0/price-tracking/history/{canonical_product_id}",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "scope",
+                  "value": "Test",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa11qyutmeU9KNuq698",
+                  "type": "string"
+                },
+                {
+                  "key": "clientSecret",
+                  "value": "RLZygsT1GvItGoF4XkTFs05DjQPXC5Rk0WoP-mk6tNwHJRUSV050xgzuxgZtF836",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v0/price-tracking/history/OpWMqI6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v0",
+                "price-tracking",
+                "history",
+                "OpWMqI6"
+              ],
+              "query": [
+                {
+                  "key": "days",
+                  "value": "30",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "### **canonical_product_id** _(string, required)_\n\nCanonical product ID to retrieve price history for.\n\n### **days** _(integer, optional)_\n\nNumber of days of price history to fetch.\n\n- Default: `30`\n    \n- Maximum: `30`"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /ubisoft/v0/price-tracking/subscriptions",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "scope",
+                  "value": "Test",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa11qyutmeU9KNuq698",
+                  "type": "string"
+                },
+                {
+                  "key": "clientSecret",
+                  "value": "RLZygsT1GvItGoF4XkTFs05DjQPXC5Rk0WoP-mk6tNwHJRUSV050xgzuxgZtF836",
+                  "type": "string"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus12tw17yjlvLJYw698/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v0/price-tracking/subscriptions?limit=1",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v0",
+                "price-tracking",
+                "subscriptions"
+              ],
+              "query": [
+                {
+                  "key": "cursor",
+                  "value": "eyJzdWJzY3JpcHRpb25faWQiOiAiMDFLUzdLR0YxNlpZSDlQUEZWWDBYWUJDOEMiLCAic3Vic2NyaXB0aW9uX3N0YXR1cyI6ICJhY3RpdmUiLCAidmVuZG9yX2lkIjogIk9pajBNNiJ9",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "limit",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "### **cursor** _(string, optional)_\n\nPagination cursor from a previous response. Its the value next_cursor.\n\n### **limit** _(integer, optional)_\n\nMaximum number of results to return.\n\n- Default: `20`\n    \n- Minimum: `1`\n    \n- Maximum: `100`"
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

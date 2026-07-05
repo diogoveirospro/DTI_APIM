@@ -1,0 +1,505 @@
+{
+  "info": {
+    "_postman_id": "51ebd23a-eddf-4991-b4fe-e7d0ee179c54",
+    "name": "JSONThreatProtection Fail Requests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53427710"
+  },
+  "item": [
+    {
+      "name": "Exceeding the character limit",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"query\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{ubisoft_api}}/v1/search",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v1",
+            "search"
+          ]
+        },
+        "description": "### **query** _(string, optional)_\n\nSearch query.\n\nAt least one of `query`, `image_url`, or `base64_image` must be provided.\n\nExample:\n\n```\n\"nike shoes\"\n\n ```\n\n---\n\n### **image_url** _(string, optional)_\n\nPublic image URL used for visual search.\n\n---\n\n### **base64_image** _(string, optional)_\n\nBase64 encoded image.\n\n---\n\n### **limit** _(integer, optional)_\n\nMaximum number of results.\n\nDefault: 20\n\nMax: 30\n\n---\n\n## **filters** _(object, optional)_\n\nSearch will only return products matching ALL filters.\n\n---\n\n### **filters.brand_ids** _(string\\[\\])_\n\nFilter by brand IDs.\n\n---\n\n### **filters.gender** _(enum)_\n\n```\nmale, female\n\n ```\n\n---\n\n### **filters.condition** _(enum)_\n\n```\nnew, refurbished, used\n\n ```\n\n---\n\n### **filters.age** _(enum\\[\\])_\n\n```\nnewborn, infant, toddler, kids, adult\n\n ```\n\n---\n\n### **filters.price** _(object)_\n\n- **min_price** _(number)_\n    \n- **max_price** _(number)_\n    \n\n---\n\n### **filters.availability** _(enum\\[\\])_\n\n```\nInStock, LimitedAvailability, PreOrder, BackOrder, SoldOut, OutOfStock, Discontinued, Unknown\n\n ```\n\n---\n\n### **filters.website_ids** _(string\\[\\])_\n\nExample:\n\n```\nnike.com\n\n ```\n\n---\n\n### **filters.category_ids** _(string\\[\\])_\n\nExample:\n\n```\nApparel & Accessories > Shoes\n\n ```\n\n---\n\n### **filters.exclude_brand_ids** _(string\\[\\])_\n\nExclude brands\n\n---\n\n### **filters.exclude_website_ids** _(string\\[\\])_\n\nExclude websites\n\n---\n\n### **filters.exclude_category_ids** _(string\\[\\])_\n\nExclude categories\n\n---\n\n## **config** _(object, optional)_\n\n### **config.language**\n\n```\nen, de, fr, it, es, nl, sv, fi, pt, cs\n\n ```\n\n---\n\n### **config.country**\n\n```\nUS, GB, EU, AU, CA, IE, DE, AT, FR, BE, IT, ES, NL, SE, FI, PT, CZ\n\n ```\n\n---\n\n### **config.currency**\n\n```\nUSD, CAD, AUD, GBP, EUR, SEK, CZK\n\n ```\n\n---\n\n### **config.keyword_search_only** _(boolean)_\n\n- `true` → keyword only\n    \n- `false` → hybrid (default)\n    \n\n⚠️ Cannot be used with image search\n\n---\n\n### **page_token** _(string, optional)_\n\nUsed for pagination from previous response. Can be found at the end of a request.\n\nExemplos de JSON compativéis:\n\n# EXEMPLO COMPLETO (USA TODOS OS CAMPOS)\n\n{  \n\"query\": \"nike shoes\",  \n\"limit\": 10,  \n\"filters\": {  \n\"brand_ids\": \\[\"MpZS\"\\],  \n\"gender\": \"female\",  \n\"condition\": \"new\",  \n\"age\": \\[\"adult\"\\],  \n\"price\": {  \n\"min_price\": 40,  \n\"max_price\": 200  \n},  \n\"availability\": \\[\"InStock\"\\],  \n\"website_ids\": \\[\"nike.com\", \"footlocker.com\"\\],  \n\"category_ids\": \\[\"Apparel & Accessories > Shoes\"\\],  \n\"exclude_brand_ids\": \\[\\],  \n\"exclude_website_ids\": \\[\\],  \n\"exclude_category_ids\": \\[\\]  \n},  \n\"config\": {  \n\"language\": \"en\",  \n\"country\": \"US\",  \n\"currency\": \"USD\",  \n\"keyword_search_only\": false  \n}  \n}\n\n---\n\n# EXEMPLO MÍNIMO\n\n{  \n\"query\": \"nike\"  \n}\n\n# EXEMPLO COM IMAGE SEARCH\n\n{  \n\"image_url\": \"[https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&amp;mid=Kddv](https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&mid=Kddv)[\"](https://example.com/shoe.jpg),  \n\"limit\": 10  \n}\n\n# EXEMPLO COM PAGINATION\n\n{  \n\"query\": \"nike shoes\",  \n\"page_token\": \"eyJjYWNoZV9rZXkiOiAic2VhcmNoOjJiODcxZTlmNGQzNzM5YTkiLCAib2Zmc2V0IjogNX0=\"  \n}"
+      },
+      "response": []
+    },
+    {
+      "name": "Exceeding the Object Entry limit",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"query\": \"nike\",\r\n  \"filters\": {\r\n    \"k1\": 1,\"k2\": 1,\"k3\": 1,\"k4\": 1,\"k5\": 1,\r\n    \"k6\": 1,\"k7\": 1,\"k8\": 1,\"k9\": 1,\"k10\": 1,\r\n    \"k11\": 1,\"k12\": 1,\"k13\": 1,\"k14\": 1,\"k15\": 1,\r\n    \"k16\": 1,\"k17\": 1,\"k18\": 1,\"k19\": 1,\"k20\": 1,\r\n    \"k21\": 1,\"k22\": 1,\"k23\": 1,\"k24\": 1,\"k25\": 1,\r\n    \"k26\": 1,\"k27\": 1,\"k28\": 1,\"k29\": 1,\"k30\": 1,\r\n    \"k31\": 1\r\n  }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{ubisoft_api}}/v1/search",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v1",
+            "search"
+          ]
+        },
+        "description": "### **query** _(string, optional)_\n\nSearch query.\n\nAt least one of `query`, `image_url`, or `base64_image` must be provided.\n\nExample:\n\n```\n\"nike shoes\"\n\n ```\n\n---\n\n### **image_url** _(string, optional)_\n\nPublic image URL used for visual search.\n\n---\n\n### **base64_image** _(string, optional)_\n\nBase64 encoded image.\n\n---\n\n### **limit** _(integer, optional)_\n\nMaximum number of results.\n\nDefault: 20\n\nMax: 30\n\n---\n\n## **filters** _(object, optional)_\n\nSearch will only return products matching ALL filters.\n\n---\n\n### **filters.brand_ids** _(string\\[\\])_\n\nFilter by brand IDs.\n\n---\n\n### **filters.gender** _(enum)_\n\n```\nmale, female\n\n ```\n\n---\n\n### **filters.condition** _(enum)_\n\n```\nnew, refurbished, used\n\n ```\n\n---\n\n### **filters.age** _(enum\\[\\])_\n\n```\nnewborn, infant, toddler, kids, adult\n\n ```\n\n---\n\n### **filters.price** _(object)_\n\n- **min_price** _(number)_\n    \n- **max_price** _(number)_\n    \n\n---\n\n### **filters.availability** _(enum\\[\\])_\n\n```\nInStock, LimitedAvailability, PreOrder, BackOrder, SoldOut, OutOfStock, Discontinued, Unknown\n\n ```\n\n---\n\n### **filters.website_ids** _(string\\[\\])_\n\nExample:\n\n```\nnike.com\n\n ```\n\n---\n\n### **filters.category_ids** _(string\\[\\])_\n\nExample:\n\n```\nApparel & Accessories > Shoes\n\n ```\n\n---\n\n### **filters.exclude_brand_ids** _(string\\[\\])_\n\nExclude brands\n\n---\n\n### **filters.exclude_website_ids** _(string\\[\\])_\n\nExclude websites\n\n---\n\n### **filters.exclude_category_ids** _(string\\[\\])_\n\nExclude categories\n\n---\n\n## **config** _(object, optional)_\n\n### **config.language**\n\n```\nen, de, fr, it, es, nl, sv, fi, pt, cs\n\n ```\n\n---\n\n### **config.country**\n\n```\nUS, GB, EU, AU, CA, IE, DE, AT, FR, BE, IT, ES, NL, SE, FI, PT, CZ\n\n ```\n\n---\n\n### **config.currency**\n\n```\nUSD, CAD, AUD, GBP, EUR, SEK, CZK\n\n ```\n\n---\n\n### **config.keyword_search_only** _(boolean)_\n\n- `true` → keyword only\n    \n- `false` → hybrid (default)\n    \n\n⚠️ Cannot be used with image search\n\n---\n\n### **page_token** _(string, optional)_\n\nUsed for pagination from previous response. Can be found at the end of a request.\n\nExemplos de JSON compativéis:\n\n# EXEMPLO COMPLETO (USA TODOS OS CAMPOS)\n\n{  \n\"query\": \"nike shoes\",  \n\"limit\": 10,  \n\"filters\": {  \n\"brand_ids\": \\[\"MpZS\"\\],  \n\"gender\": \"female\",  \n\"condition\": \"new\",  \n\"age\": \\[\"adult\"\\],  \n\"price\": {  \n\"min_price\": 40,  \n\"max_price\": 200  \n},  \n\"availability\": \\[\"InStock\"\\],  \n\"website_ids\": \\[\"nike.com\", \"footlocker.com\"\\],  \n\"category_ids\": \\[\"Apparel & Accessories > Shoes\"\\],  \n\"exclude_brand_ids\": \\[\\],  \n\"exclude_website_ids\": \\[\\],  \n\"exclude_category_ids\": \\[\\]  \n},  \n\"config\": {  \n\"language\": \"en\",  \n\"country\": \"US\",  \n\"currency\": \"USD\",  \n\"keyword_search_only\": false  \n}  \n}\n\n---\n\n# EXEMPLO MÍNIMO\n\n{  \n\"query\": \"nike\"  \n}\n\n# EXEMPLO COM IMAGE SEARCH\n\n{  \n\"image_url\": \"[https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&amp;mid=Kddv](https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&mid=Kddv)[\"](https://example.com/shoe.jpg),  \n\"limit\": 10  \n}\n\n# EXEMPLO COM PAGINATION\n\n{  \n\"query\": \"nike shoes\",  \n\"page_token\": \"eyJjYWNoZV9rZXkiOiAic2VhcmNoOjJiODcxZTlmNGQzNzM5YTkiLCAib2Zmc2V0IjogNX0=\"  \n}"
+      },
+      "response": []
+    },
+    {
+      "name": "Exceeding the Object Entry Name length limit",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"query\": \"nike\",\r\n  \"filters\": {\r\n    \"this_is_a_very_very_very_very_very_very_very_long_field_name_exceeding_50_characters\": \"value\"\r\n  }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{ubisoft_api}}/v1/search",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v1",
+            "search"
+          ]
+        },
+        "description": "### **query** _(string, optional)_\n\nSearch query.\n\nAt least one of `query`, `image_url`, or `base64_image` must be provided.\n\nExample:\n\n```\n\"nike shoes\"\n\n ```\n\n---\n\n### **image_url** _(string, optional)_\n\nPublic image URL used for visual search.\n\n---\n\n### **base64_image** _(string, optional)_\n\nBase64 encoded image.\n\n---\n\n### **limit** _(integer, optional)_\n\nMaximum number of results.\n\nDefault: 20\n\nMax: 30\n\n---\n\n## **filters** _(object, optional)_\n\nSearch will only return products matching ALL filters.\n\n---\n\n### **filters.brand_ids** _(string\\[\\])_\n\nFilter by brand IDs.\n\n---\n\n### **filters.gender** _(enum)_\n\n```\nmale, female\n\n ```\n\n---\n\n### **filters.condition** _(enum)_\n\n```\nnew, refurbished, used\n\n ```\n\n---\n\n### **filters.age** _(enum\\[\\])_\n\n```\nnewborn, infant, toddler, kids, adult\n\n ```\n\n---\n\n### **filters.price** _(object)_\n\n- **min_price** _(number)_\n    \n- **max_price** _(number)_\n    \n\n---\n\n### **filters.availability** _(enum\\[\\])_\n\n```\nInStock, LimitedAvailability, PreOrder, BackOrder, SoldOut, OutOfStock, Discontinued, Unknown\n\n ```\n\n---\n\n### **filters.website_ids** _(string\\[\\])_\n\nExample:\n\n```\nnike.com\n\n ```\n\n---\n\n### **filters.category_ids** _(string\\[\\])_\n\nExample:\n\n```\nApparel & Accessories > Shoes\n\n ```\n\n---\n\n### **filters.exclude_brand_ids** _(string\\[\\])_\n\nExclude brands\n\n---\n\n### **filters.exclude_website_ids** _(string\\[\\])_\n\nExclude websites\n\n---\n\n### **filters.exclude_category_ids** _(string\\[\\])_\n\nExclude categories\n\n---\n\n## **config** _(object, optional)_\n\n### **config.language**\n\n```\nen, de, fr, it, es, nl, sv, fi, pt, cs\n\n ```\n\n---\n\n### **config.country**\n\n```\nUS, GB, EU, AU, CA, IE, DE, AT, FR, BE, IT, ES, NL, SE, FI, PT, CZ\n\n ```\n\n---\n\n### **config.currency**\n\n```\nUSD, CAD, AUD, GBP, EUR, SEK, CZK\n\n ```\n\n---\n\n### **config.keyword_search_only** _(boolean)_\n\n- `true` → keyword only\n    \n- `false` → hybrid (default)\n    \n\n⚠️ Cannot be used with image search\n\n---\n\n### **page_token** _(string, optional)_\n\nUsed for pagination from previous response. Can be found at the end of a request.\n\nExemplos de JSON compativéis:\n\n# EXEMPLO COMPLETO (USA TODOS OS CAMPOS)\n\n{  \n\"query\": \"nike shoes\",  \n\"limit\": 10,  \n\"filters\": {  \n\"brand_ids\": \\[\"MpZS\"\\],  \n\"gender\": \"female\",  \n\"condition\": \"new\",  \n\"age\": \\[\"adult\"\\],  \n\"price\": {  \n\"min_price\": 40,  \n\"max_price\": 200  \n},  \n\"availability\": \\[\"InStock\"\\],  \n\"website_ids\": \\[\"nike.com\", \"footlocker.com\"\\],  \n\"category_ids\": \\[\"Apparel & Accessories > Shoes\"\\],  \n\"exclude_brand_ids\": \\[\\],  \n\"exclude_website_ids\": \\[\\],  \n\"exclude_category_ids\": \\[\\]  \n},  \n\"config\": {  \n\"language\": \"en\",  \n\"country\": \"US\",  \n\"currency\": \"USD\",  \n\"keyword_search_only\": false  \n}  \n}\n\n---\n\n# EXEMPLO MÍNIMO\n\n{  \n\"query\": \"nike\"  \n}\n\n# EXEMPLO COM IMAGE SEARCH\n\n{  \n\"image_url\": \"[https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&amp;mid=Kddv](https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&mid=Kddv)[\"](https://example.com/shoe.jpg),  \n\"limit\": 10  \n}\n\n# EXEMPLO COM PAGINATION\n\n{  \n\"query\": \"nike shoes\",  \n\"page_token\": \"eyJjYWNoZV9rZXkiOiAic2VhcmNoOjJiODcxZTlmNGQzNzM5YTkiLCAib2Zmc2V0IjogNX0=\"  \n}"
+      },
+      "response": []
+    },
+    {
+      "name": "Exceeding the array element limit",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"query\": \"nike\",\r\n  \"filters\": {\r\n    \"brand_ids\": [\r\n      \"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\",\"10\",\r\n      \"11\",\"12\",\"13\",\"14\",\"15\",\"16\",\"17\",\"18\",\"19\",\"20\",\r\n      \"21\",\"22\",\"23\",\"24\",\"25\",\"26\",\"27\",\"28\",\"29\",\"30\",\r\n      \"31\",\"32\",\"33\",\"34\",\"35\",\"36\",\"37\",\"38\",\"39\",\"40\",\r\n      \"41\",\"42\",\"43\",\"44\",\"45\",\"46\",\"47\",\"48\",\"49\",\"50\",\r\n      \"51\",\"52\",\"53\",\"54\",\"55\",\"56\",\"57\",\"58\",\"59\",\"60\",\r\n      \"61\",\"62\",\"63\",\"64\",\"65\",\"66\",\"67\",\"68\",\"69\",\"70\",\r\n      \"71\",\"72\",\"73\",\"74\",\"75\",\"76\",\"77\",\"78\",\"79\",\"80\",\r\n      \"81\",\"82\",\"83\",\"84\",\"85\",\"86\",\"87\",\"88\",\"89\",\"90\",\r\n      \"91\",\"92\",\"93\",\"94\",\"95\",\"96\",\"97\",\"98\",\"99\",\"100\",\r\n      \"101\"\r\n    ]\r\n  }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{ubisoft_api}}/v1/search",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v1",
+            "search"
+          ]
+        },
+        "description": "### **query** _(string, optional)_\n\nSearch query.\n\nAt least one of `query`, `image_url`, or `base64_image` must be provided.\n\nExample:\n\n```\n\"nike shoes\"\n\n ```\n\n---\n\n### **image_url** _(string, optional)_\n\nPublic image URL used for visual search.\n\n---\n\n### **base64_image** _(string, optional)_\n\nBase64 encoded image.\n\n---\n\n### **limit** _(integer, optional)_\n\nMaximum number of results.\n\nDefault: 20\n\nMax: 30\n\n---\n\n## **filters** _(object, optional)_\n\nSearch will only return products matching ALL filters.\n\n---\n\n### **filters.brand_ids** _(string\\[\\])_\n\nFilter by brand IDs.\n\n---\n\n### **filters.gender** _(enum)_\n\n```\nmale, female\n\n ```\n\n---\n\n### **filters.condition** _(enum)_\n\n```\nnew, refurbished, used\n\n ```\n\n---\n\n### **filters.age** _(enum\\[\\])_\n\n```\nnewborn, infant, toddler, kids, adult\n\n ```\n\n---\n\n### **filters.price** _(object)_\n\n- **min_price** _(number)_\n    \n- **max_price** _(number)_\n    \n\n---\n\n### **filters.availability** _(enum\\[\\])_\n\n```\nInStock, LimitedAvailability, PreOrder, BackOrder, SoldOut, OutOfStock, Discontinued, Unknown\n\n ```\n\n---\n\n### **filters.website_ids** _(string\\[\\])_\n\nExample:\n\n```\nnike.com\n\n ```\n\n---\n\n### **filters.category_ids** _(string\\[\\])_\n\nExample:\n\n```\nApparel & Accessories > Shoes\n\n ```\n\n---\n\n### **filters.exclude_brand_ids** _(string\\[\\])_\n\nExclude brands\n\n---\n\n### **filters.exclude_website_ids** _(string\\[\\])_\n\nExclude websites\n\n---\n\n### **filters.exclude_category_ids** _(string\\[\\])_\n\nExclude categories\n\n---\n\n## **config** _(object, optional)_\n\n### **config.language**\n\n```\nen, de, fr, it, es, nl, sv, fi, pt, cs\n\n ```\n\n---\n\n### **config.country**\n\n```\nUS, GB, EU, AU, CA, IE, DE, AT, FR, BE, IT, ES, NL, SE, FI, PT, CZ\n\n ```\n\n---\n\n### **config.currency**\n\n```\nUSD, CAD, AUD, GBP, EUR, SEK, CZK\n\n ```\n\n---\n\n### **config.keyword_search_only** _(boolean)_\n\n- `true` → keyword only\n    \n- `false` → hybrid (default)\n    \n\n⚠️ Cannot be used with image search\n\n---\n\n### **page_token** _(string, optional)_\n\nUsed for pagination from previous response. Can be found at the end of a request.\n\nExemplos de JSON compativéis:\n\n# EXEMPLO COMPLETO (USA TODOS OS CAMPOS)\n\n{  \n\"query\": \"nike shoes\",  \n\"limit\": 10,  \n\"filters\": {  \n\"brand_ids\": \\[\"MpZS\"\\],  \n\"gender\": \"female\",  \n\"condition\": \"new\",  \n\"age\": \\[\"adult\"\\],  \n\"price\": {  \n\"min_price\": 40,  \n\"max_price\": 200  \n},  \n\"availability\": \\[\"InStock\"\\],  \n\"website_ids\": \\[\"nike.com\", \"footlocker.com\"\\],  \n\"category_ids\": \\[\"Apparel & Accessories > Shoes\"\\],  \n\"exclude_brand_ids\": \\[\\],  \n\"exclude_website_ids\": \\[\\],  \n\"exclude_category_ids\": \\[\\]  \n},  \n\"config\": {  \n\"language\": \"en\",  \n\"country\": \"US\",  \n\"currency\": \"USD\",  \n\"keyword_search_only\": false  \n}  \n}\n\n---\n\n# EXEMPLO MÍNIMO\n\n{  \n\"query\": \"nike\"  \n}\n\n# EXEMPLO COM IMAGE SEARCH\n\n{  \n\"image_url\": \"[https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&amp;mid=Kddv](https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&mid=Kddv)[\"](https://example.com/shoe.jpg),  \n\"limit\": 10  \n}\n\n# EXEMPLO COM PAGINATION\n\n{  \n\"query\": \"nike shoes\",  \n\"page_token\": \"eyJjYWNoZV9rZXkiOiAic2VhcmNoOjJiODcxZTlmNGQzNzM5YTkiLCAib2Zmc2V0IjogNX0=\"  \n}"
+      },
+      "response": []
+    },
+    {
+      "name": "Exceeding the json structure depth limit",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"a\": {\r\n    \"b\": {\r\n      \"c\": {\r\n        \"d\": {\r\n          \"e\": {\r\n            \"f\": {\r\n              \"g\": {\r\n                \"h\": {\r\n                  \"i\": {\r\n                    \"j\": {\r\n                      \"k\": \"too deep\"\r\n                    }\r\n                  }\r\n                }\r\n              }\r\n            }\r\n          }\r\n        }\r\n      }\r\n    }\r\n  },\r\n  \"query\": \"nike\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{ubisoft_api}}/v1/search",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v1",
+            "search"
+          ]
+        },
+        "description": "### **query** _(string, optional)_\n\nSearch query.\n\nAt least one of `query`, `image_url`, or `base64_image` must be provided.\n\nExample:\n\n```\n\"nike shoes\"\n\n ```\n\n---\n\n### **image_url** _(string, optional)_\n\nPublic image URL used for visual search.\n\n---\n\n### **base64_image** _(string, optional)_\n\nBase64 encoded image.\n\n---\n\n### **limit** _(integer, optional)_\n\nMaximum number of results.\n\nDefault: 20\n\nMax: 30\n\n---\n\n## **filters** _(object, optional)_\n\nSearch will only return products matching ALL filters.\n\n---\n\n### **filters.brand_ids** _(string\\[\\])_\n\nFilter by brand IDs.\n\n---\n\n### **filters.gender** _(enum)_\n\n```\nmale, female\n\n ```\n\n---\n\n### **filters.condition** _(enum)_\n\n```\nnew, refurbished, used\n\n ```\n\n---\n\n### **filters.age** _(enum\\[\\])_\n\n```\nnewborn, infant, toddler, kids, adult\n\n ```\n\n---\n\n### **filters.price** _(object)_\n\n- **min_price** _(number)_\n    \n- **max_price** _(number)_\n    \n\n---\n\n### **filters.availability** _(enum\\[\\])_\n\n```\nInStock, LimitedAvailability, PreOrder, BackOrder, SoldOut, OutOfStock, Discontinued, Unknown\n\n ```\n\n---\n\n### **filters.website_ids** _(string\\[\\])_\n\nExample:\n\n```\nnike.com\n\n ```\n\n---\n\n### **filters.category_ids** _(string\\[\\])_\n\nExample:\n\n```\nApparel & Accessories > Shoes\n\n ```\n\n---\n\n### **filters.exclude_brand_ids** _(string\\[\\])_\n\nExclude brands\n\n---\n\n### **filters.exclude_website_ids** _(string\\[\\])_\n\nExclude websites\n\n---\n\n### **filters.exclude_category_ids** _(string\\[\\])_\n\nExclude categories\n\n---\n\n## **config** _(object, optional)_\n\n### **config.language**\n\n```\nen, de, fr, it, es, nl, sv, fi, pt, cs\n\n ```\n\n---\n\n### **config.country**\n\n```\nUS, GB, EU, AU, CA, IE, DE, AT, FR, BE, IT, ES, NL, SE, FI, PT, CZ\n\n ```\n\n---\n\n### **config.currency**\n\n```\nUSD, CAD, AUD, GBP, EUR, SEK, CZK\n\n ```\n\n---\n\n### **config.keyword_search_only** _(boolean)_\n\n- `true` → keyword only\n    \n- `false` → hybrid (default)\n    \n\n⚠️ Cannot be used with image search\n\n---\n\n### **page_token** _(string, optional)_\n\nUsed for pagination from previous response. Can be found at the end of a request.\n\nExemplos de JSON compativéis:\n\n# EXEMPLO COMPLETO (USA TODOS OS CAMPOS)\n\n{  \n\"query\": \"nike shoes\",  \n\"limit\": 10,  \n\"filters\": {  \n\"brand_ids\": \\[\"MpZS\"\\],  \n\"gender\": \"female\",  \n\"condition\": \"new\",  \n\"age\": \\[\"adult\"\\],  \n\"price\": {  \n\"min_price\": 40,  \n\"max_price\": 200  \n},  \n\"availability\": \\[\"InStock\"\\],  \n\"website_ids\": \\[\"nike.com\", \"footlocker.com\"\\],  \n\"category_ids\": \\[\"Apparel & Accessories > Shoes\"\\],  \n\"exclude_brand_ids\": \\[\\],  \n\"exclude_website_ids\": \\[\\],  \n\"exclude_category_ids\": \\[\\]  \n},  \n\"config\": {  \n\"language\": \"en\",  \n\"country\": \"US\",  \n\"currency\": \"USD\",  \n\"keyword_search_only\": false  \n}  \n}\n\n---\n\n# EXEMPLO MÍNIMO\n\n{  \n\"query\": \"nike\"  \n}\n\n# EXEMPLO COM IMAGE SEARCH\n\n{  \n\"image_url\": \"[https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&amp;mid=Kddv](https://cdn.trychannel3.com/9c323d0b-d9bd-4e86-96bb-208757416e26?aid=01KS7HCTPHA8WQ9K8ADZDHN05R&mid=Kddv)[\"](https://example.com/shoe.jpg),  \n\"limit\": 10  \n}\n\n# EXEMPLO COM PAGINATION\n\n{  \n\"query\": \"nike shoes\",  \n\"page_token\": \"eyJjYWNoZV9rZXkiOiAic2VhcmNoOjJiODcxZTlmNGQzNzM5YTkiLCAib2Zmc2V0IjogNX0=\"  \n}"
+      },
+      "response": []
+    }
+  ]
+}

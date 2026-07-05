@@ -1,0 +1,785 @@
+{
+  "info": {
+    "_postman_id": "caa4a491-a653-4f9a-8c1b-3a8957b3d05d",
+    "name": "Rejected Requests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53427710"
+  },
+  "item": [
+    {
+      "name": "POST /ubisoft/v1/image-search",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"image_url\": \"https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/air-max-270-shoes.jpg\",\r\n  \"limit\": 10,\r\n  \"filters\": {\r\n    \"brand_ids\": [\"MpZS\"],\r\n    \"gender\": \"female\",\r\n    \"condition\": \"new\",\r\n    \"age\": [\"adult\"],\r\n    \"price\": {\r\n      \"min_price\": 40,\r\n      \"max_price\": 200\r\n    },\r\n    \"availability\": [\"InStock\"],\r\n    \"website_ids\": [\"nike.com\", \"footlocker.com\"],\r\n    \"category_ids\": [\"Apparel & Accessories > Shoes\"],\r\n    \"exclude_brand_ids\": [],\r\n    \"exclude_website_ids\": [],\r\n    \"exclude_category_ids\": []\r\n  },\r\n  \"config\": {\r\n    \"language\": \"en\",\r\n    \"country\": \"US\",\r\n    \"currency\": \"USD\"\r\n  }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{ubisoft_api}}/v1/image-search",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v1",
+            "image-search"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /ubisoft/v1/brands/search",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{ubisoft_api}}/v1/brands/search?query=Nike&limit=4",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v1",
+            "brands",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "query",
+              "value": "Nike",
+              "type": "text"
+            },
+            {
+              "key": "limit",
+              "value": "4",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /ubisoft/v1/brands",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{ubisoft_api}}/v1/brands?limit=2",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v1",
+            "brands"
+          ],
+          "query": [
+            {
+              "key": "limit",
+              "value": "2",
+              "type": "text"
+            },
+            {
+              "key": "cursor",
+              "value": null,
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /ubisoft/v1/brands/{brand_id}",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{ubisoft_api}}/v1/brands/1SpH",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v1",
+            "brands",
+            "1SpH"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /ubisoft/v1/categories/search",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{ubisoft_api}}/v1/categories/search?query=sofas&limit=5",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v1",
+            "categories",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "query",
+              "value": "sofas",
+              "type": "text"
+            },
+            {
+              "key": "limit",
+              "value": "5",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /ubisoft/v1/categories",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{ubisoft_api}}/v1/categories",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v1",
+            "categories"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /ubisoft/v1/categories/{slug}",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{ubisoft_api}}/v1/categories/{slug}?slug=animals-pet-supplies",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v1",
+            "categories",
+            "{slug}"
+          ],
+          "query": [
+            {
+              "key": "slug",
+              "value": "animals-pet-supplies",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /ubisoft/v0/websites",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "clientSecret",
+              "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+              "type": "string"
+            },
+            {
+              "key": "clientId",
+              "value": "0oa12t16pqouQ0ppd698",
+              "type": "string"
+            },
+            {
+              "key": "authRequestParams",
+              "value": [],
+              "type": "any"
+            },
+            {
+              "key": "tokenName",
+              "value": "token",
+              "type": "string"
+            },
+            {
+              "key": "headerPrefix",
+              "value": "Bearer",
+              "type": "string"
+            },
+            {
+              "key": "state",
+              "value": "test13",
+              "type": "string"
+            },
+            {
+              "key": "useBrowser",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "accessTokenUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+              "type": "string"
+            },
+            {
+              "key": "authUrl",
+              "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+              "type": "string"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://www.getpostman.com/oauth2/callback",
+              "type": "string"
+            },
+            {
+              "key": "scope",
+              "value": "framework",
+              "type": "string"
+            },
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "apikey",
+            "value": "{{apikey}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{ubisoft_api}}/v0/websites?query=ubisoft",
+          "host": [
+            "{{ubisoft_api}}"
+          ],
+          "path": [
+            "v0",
+            "websites"
+          ],
+          "query": [
+            {
+              "key": "query",
+              "value": "ubisoft"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

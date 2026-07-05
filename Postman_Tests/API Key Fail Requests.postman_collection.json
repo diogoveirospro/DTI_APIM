@@ -1,0 +1,473 @@
+{
+  "info": {
+    "_postman_id": "c34afa0a-0dcf-4420-b78d-a277c5c6fb0b",
+    "name": "API Key Fail Requests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53427710"
+  },
+  "item": [
+    {
+      "name": "Missing API Key",
+      "item": [
+        {
+          "name": "No apikey header",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/products/uRoWKoj?language=en&country=US&currency=USD&website_ids=millenniumshoes.com&website_ids=https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "products",
+                "uRoWKoj"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                },
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "currency",
+                  "value": "USD"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "millenniumshoes.com"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6"
+                }
+              ]
+            },
+            "description": "# **Estamos a usar o endpoint:** GET /v1/products/{product_id}"
+          },
+          "response": []
+        },
+        {
+          "name": "Empty apikey",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/products/uRoWKoj?language=en&country=US&currency=USD&website_ids=millenniumshoes.com&website_ids=https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "products",
+                "uRoWKoj"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                },
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "currency",
+                  "value": "USD"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "millenniumshoes.com"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6"
+                }
+              ]
+            },
+            "description": "# **Estamos a usar o endpoint:** GET /v1/products/{product_id}"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Wrong API key",
+      "item": [
+        {
+          "name": "Incorrect Format API key",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "This is a test btw",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/products/uRoWKoj?language=en&country=US&currency=USD&website_ids=millenniumshoes.com&website_ids=https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "products",
+                "uRoWKoj"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                },
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "currency",
+                  "value": "USD"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "millenniumshoes.com"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6"
+                }
+              ]
+            },
+            "description": "# **Estamos a usar o endpoint:** GET /v1/products/{product_id}"
+          },
+          "response": []
+        },
+        {
+          "name": "Api key for a different resource",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "LvXBGNuV832uCi9Ko58eIybBD6aBmR8MAghIzlfvkhyx8y0e",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/products/uRoWKoj?language=en&country=US&currency=USD&website_ids=millenniumshoes.com&website_ids=https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "products",
+                "uRoWKoj"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                },
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "currency",
+                  "value": "USD"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "millenniumshoes.com"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6"
+                }
+              ]
+            },
+            "description": "# **Estamos a usar o endpoint:** GET /v1/products/{product_id}"
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "info": {
+    "_postman_id": "9832897e-965d-4936-b0cb-2e925d1bff11",
+    "name": "OAUTH2 Fail Requests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53427710"
+  },
+  "item": [
+    {
+      "name": "Missing Token",
+      "item": [
+        {
+          "name": "No Authorization Header",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/products/uRoWKoj?language=en&country=US&currency=USD&website_ids=millenniumshoes.com&website_ids=https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "products",
+                "uRoWKoj"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                },
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "currency",
+                  "value": "USD"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "millenniumshoes.com"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6"
+                }
+              ]
+            },
+            "description": "# **Estamos a usar o endpoint:** GET /v1/products/{product_id}"
+          },
+          "response": []
+        },
+        {
+          "name": "Empty Authorization Header",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "tokenName",
+                  "value": "",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "",
+                  "type": "string"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "",
+                  "type": "string"
+                },
+                {
+                  "key": "clientSecret",
+                  "value": "",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/products/uRoWKoj?language=en&country=US&currency=USD&website_ids=millenniumshoes.com&website_ids=https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "products",
+                "uRoWKoj"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                },
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "currency",
+                  "value": "USD"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "millenniumshoes.com"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6"
+                }
+              ]
+            },
+            "description": "# **Estamos a usar o endpoint:** GET /v1/products/{product_id}"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Wrong Token",
+      "item": [
+        {
+          "name": "Incorrect Format OAuth token",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "framework",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/products/uRoWKoj?language=en&country=US&currency=USD&website_ids=millenniumshoes.com&website_ids=https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "products",
+                "uRoWKoj"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                },
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "currency",
+                  "value": "USD"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "millenniumshoes.com"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6"
+                }
+              ]
+            },
+            "description": "# **Estamos a usar o endpoint:** GET /v1/products/{product_id}"
+          },
+          "response": []
+        },
+        {
+          "name": "Test Not Supported OAUTH2 method",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "clientSecret",
+                  "value": "Z2gKCJu34Ug-Z-B5Zxary50nLtHW-cjgokQfEyOWPtALJRljyGDaDYcGHF6NHbZe",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa13b268yxfjHj28698",
+                  "type": "string"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus1384y2ctsLGiqP698/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/aus1384y2ctsLGiqP698/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "scope",
+                  "value": "default",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/products/uRoWKoj?language=en&country=US&currency=USD&website_ids=millenniumshoes.com&website_ids=https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "products",
+                "uRoWKoj"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                },
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "currency",
+                  "value": "USD"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "millenniumshoes.com"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6"
+                }
+              ]
+            },
+            "description": "# **Estamos a usar o endpoint:** GET /v1/products/{product_id}"
+          },
+          "response": []
+        },
+        {
+          "name": "Test Wrong Scope",
+          "request": {
+            "auth": {
+              "type": "oauth2",
+              "oauth2": [
+                {
+                  "key": "scope",
+                  "value": "default",
+                  "type": "string"
+                },
+                {
+                  "key": "clientSecret",
+                  "value": "ag_vWXF-gDP-rsdb928Hr76pOWvRXh3yZoZyYn-4gUnu65_x47hale2nxBuIWQ3k",
+                  "type": "string"
+                },
+                {
+                  "key": "clientId",
+                  "value": "0oa12t16pqouQ0ppd698",
+                  "type": "string"
+                },
+                {
+                  "key": "authRequestParams",
+                  "value": [],
+                  "type": "any"
+                },
+                {
+                  "key": "tokenName",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "state",
+                  "value": "test13",
+                  "type": "string"
+                },
+                {
+                  "key": "useBrowser",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "accessTokenUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/token",
+                  "type": "string"
+                },
+                {
+                  "key": "authUrl",
+                  "value": "https://integrator-5317843.okta.com/oauth2/default/v1/authorize",
+                  "type": "string"
+                },
+                {
+                  "key": "redirect_uri",
+                  "value": "https://www.getpostman.com/oauth2/callback",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "apikey",
+                "value": "{{apikey}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{ubisoft_api}}/v1/products/uRoWKoj?language=en&country=US&currency=USD&website_ids=millenniumshoes.com&website_ids=https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6",
+              "host": [
+                "{{ubisoft_api}}"
+              ],
+              "path": [
+                "v1",
+                "products",
+                "uRoWKoj"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                },
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "currency",
+                  "value": "USD"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "millenniumshoes.com"
+                },
+                {
+                  "key": "website_ids",
+                  "value": "https://millenniumshoes.com/products/cj6225-482?c3_click_id=b3477e28-c0c3-424e-bc2f-8f7f711a60f2%26c3_vendor=oij0m6"
+                }
+              ]
+            },
+            "description": "**Required:**\n\n**product_id:** It is the specific product ID we are looking for.\n\nexample: uRoWKoj  \nCan be obtained via /v1/search for example.\n\n**Optional:**\n\n**website_ids:**\n\nOptional list of website IDs to constrain the buy URL to, relevant if multiple merchants exist. Accepts website IDs or domains (e.g. \"nike.com\").\n\n**language:**\n\nISO 639-1 language code. Matches any language when unset; defaults to 'en' only when country and currency are also unset.\n\nInput should be 'en', 'de', 'fr', 'it', 'es', 'nl', 'sv', 'fi', 'pt', 'cs', 'el' or 'ro'.\n\n**country:**\n\n3166-1 alpha-2 country code. Matches any country when unset; defaults to 'US' only when language and currency are also unset.\n\nInput should be 'US', 'GB', 'EU', 'AU', 'CA', 'IE', 'DE', 'AT', 'FR', 'BE', 'IT', 'ES', 'NL', 'SE', 'FI', 'PT', 'CZ', 'GR' or 'RO'.\n\n**currency:**\n\nISO 4217 currency code. When unset, inferred from `country` (e.g. GB -> GBP); falls back to 'USD' only when all three locale fields are unset.\n\nInput should be 'USD', 'CAD', 'AUD', 'GBP', 'EUR', 'SEK', 'CZK' or 'RON'."
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
